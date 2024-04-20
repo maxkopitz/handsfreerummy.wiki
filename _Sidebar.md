@@ -1,1 +1,0 @@
-This is the _Hands-free Rummy_ wiki. [Wiki Home](https://github.com/maxkopitz/handsfreerummy/wiki)
