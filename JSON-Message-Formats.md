@@ -1,6 +1,6 @@
-# Hands-Free-Rummy
+# JSON Message Formats
 
-HTTP Response
+## HTTP Response
 
 ```json
 {
@@ -10,7 +10,7 @@ HTTP Response
 }
 ```
 
-WebSocket Response
+## WebSocket Response
 ```json
 {
 "status": "success",
